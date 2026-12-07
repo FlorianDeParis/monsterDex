@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" shape-rendering="crispEdges">
+  <!-- Encounter condition: radar -->
+  <rect x="24" y="0" width="4" height="2" fill="#313131"/>
+  <rect x="22" y="2" width="2" height="4" fill="#313131"/>
+  <rect x="24" y="2" width="4" height="2" fill="#D8E0E8"/>
+  <rect x="28" y="2" width="2" height="4" fill="#313131"/>
+  <rect x="24" y="4" width="2" height="2" fill="#D8E0E8"/>
+  <rect x="26" y="4" width="2" height="2" fill="#404858"/>
+  <rect x="4" y="6" width="18" height="2" fill="#313131"/>
+  <rect x="22" y="6" width="2" height="2" fill="#687080"/>
+  <rect x="24" y="6" width="4" height="2" fill="#313131"/>
+  <rect x="2" y="8" width="2" height="20" fill="#313131"/>
+  <rect x="4" y="8" width="4" height="2" fill="#F87870"/>
+  <rect x="8" y="8" width="14" height="2" fill="#D84040"/>
+  <rect x="22" y="8" width="2" height="2" fill="#A81818"/>
+  <rect x="24" y="8" width="2" height="2" fill="#D84040"/>
+  <rect x="26" y="8" width="2" height="18" fill="#A81818"/>
+  <rect x="28" y="8" width="2" height="20" fill="#313131"/>
+  <rect x="4" y="10" width="4" height="2" fill="#FFC8C0"/>
+  <rect x="8" y="10" width="16" height="2" fill="#3A7018"/>
+  <rect x="24" y="10" width="2" height="12" fill="#E03028"/>
+  <rect x="4" y="12" width="2" height="14" fill="#F87870"/>
+  <rect x="6" y="12" width="2" height="14" fill="#E03028"/>
+  <rect x="8" y="12" width="2" height="8" fill="#3A7018"/>
+  <rect x="10" y="12" width="8" height="2" fill="#73AC31"/>
+  <rect x="18" y="12" width="2" height="2" fill="#F8F8F8"/>
+  <rect x="20" y="12" width="2" height="4" fill="#73AC31"/>
+  <rect x="22" y="12" width="2" height="8" fill="#3A7018"/>
+  <rect x="10" y="14" width="2" height="4" fill="#73AC31"/>
+  <rect x="12" y="14" width="8" height="2" fill="#F8F8F8"/>
+  <rect x="12" y="16" width="6" height="2" fill="#F8F8F8"/>
+  <rect x="18" y="16" width="4" height="2" fill="#73AC31"/>
+  <rect x="10" y="18" width="12" height="2" fill="#73AC31"/>
+  <rect x="8" y="20" width="16" height="2" fill="#3A7018"/>
+  <rect x="8" y="22" width="4" height="4" fill="#F8D030"/>
+  <rect x="12" y="22" width="2" height="4" fill="#E03028"/>
+  <rect x="14" y="22" width="4" height="4" fill="#F8D030"/>
+  <rect x="18" y="22" width="8" height="4" fill="#E03028"/>
+  <rect x="4" y="26" width="2" height="2" fill="#E03028"/>
+  <rect x="6" y="26" width="22" height="2" fill="#A81818"/>
+  <rect x="4" y="28" width="24" height="2" fill="#313131"/>
+</svg>
